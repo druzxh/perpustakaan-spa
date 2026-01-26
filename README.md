@@ -2,9 +2,10 @@
 
 Aplikasi Single Page Application (SPA) modern untuk manajemen katalog buku perpustakaan, dibangun dengan **React** dan **Vite**. Aplikasi ini memungkinkan pengguna untuk mengelola data buku (CRUD) dengan antarmuka yang responsif dan user-friendly.
 
-![Desktop View](./public/screenshots/desktop_view.png)
+![Desktop View](./public/screenshots/desktop_1.png)
 
-## 🚀 Fitur Utama
+
+## Fitur Utama
 
 - **Manajemen Buku (CRUD)**:
   - **Create**: Tambah buku baru dengan validasi form.
@@ -22,7 +23,7 @@ Aplikasi Single Page Application (SPA) modern untuk manajemen katalog buku perpu
   - Animasi transisi yang halus.
   - Notifikasi Toast untuk feedback user.
 
-## 🛠️ Teknologi yang Digunakan
+## Teknologi yang Digunakan
 
 - **Frontend Framework**: React 18
 - **Build Tool**: Vite
@@ -30,7 +31,7 @@ Aplikasi Single Page Application (SPA) modern untuk manajemen katalog buku perpu
 - **Persistensi Data**: LocalStorage API
 - **Font**: Inter (via Google Fonts)
 
-## 📂 Struktur Folder
+## Struktur Folder
 
 ```
 perpustakaan/
@@ -58,12 +59,12 @@ perpustakaan/
 └── vite.config.js          # Konfigurasi Vite
 ```
 
-## 📦 Instalasi dan Cara Menjalankan
+## Instalasi dan Cara Menjalankan
 
 Ikuti langkah-langkah berikut untuk menjalankan aplikasi di komputer lokal Anda:
 
 ### Prasyarat
-- Node.js (v14 atau lebih baru)
+- Node.js (v14 atau lebih baru) saran v20
 - npm (Node Package Manager)
 
 ### Langkah-langkah
@@ -94,13 +95,22 @@ Ikuti langkah-langkah berikut untuk menjalankan aplikasi di komputer lokal Anda:
    ```
    Hasil build akan berada di folder `dist/`.
 
-## 📱 Galeri Tampilan
+## Galeri Tampilan
 
 ### Tampilan Tablet & Mobile
 | Tablet View | Mobile View |
 |:---:|:---:|
-| ![Tablet](./public/screenshots/tablet_view.png) | ![Mobile](./public/screenshots/mobile_view.png) |
-
+| ![Tablet](./public/screenshots/tab_1.png) | ![Mobile](./public/screenshots/mobile_3.png)
 ---
+
+![Desktop View](./public/screenshots/desktop_2.png)
+![Desktop View](./public/screenshots/desktop_3.png)
+![Desktop View](./public/screenshots/desktop_4.png)
+
+<div style="display: flex; gap: 10px;">
+  <img src="./public/screenshots/mobile_1.png" width="200" />
+  <img src="./public/screenshots/mobile_2.png" width="200" />
+  <img src="./public/screenshots/mobile_4.png" width="200" />
+</div>
 
 Dikembangkan untuk memenuhi tugas proyek ITTS - Single Page Application Manajemen Data.
