@@ -104,6 +104,7 @@ const BookList = ({ books, loading, onEdit, onDelete }) => {
                                 book={book}
                                 onEdit={onEdit}
                                 onDelete={onDelete}
+                                viewMode={viewMode}
                             />
                         ))}
                     </div>
