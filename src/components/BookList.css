@@ -297,20 +297,45 @@
 
     .search-wrapper {
         max-width: 100%;
+        min-width: unset;
     }
 
     .filter-group {
+        display: flex;
         justify-content: space-between;
+        align-items: center;
         width: 100%;
+        gap: 0.75rem;
     }
 
     .category-filter {
         flex: 1;
+        min-width: 0;
+        padding: 0.75rem 2.5rem 0.75rem 1rem;
+        font-size: 0.875rem;
+        background-position: right 0.75rem center;
+    }
+
+    .view-toggle {
+        flex-shrink: 0;
+    }
+
+    .toggle-btn {
+        padding: 0.6rem 0.75rem;
+        font-size: 1rem;
     }
 }
 
 @media (max-width: 600px) {
     .books-container.grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+}
+
+@media (max-width: 400px) {
+    .books-container.grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.75rem;
     }
 }

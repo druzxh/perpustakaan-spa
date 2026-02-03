@@ -300,6 +300,79 @@
     transform: scale(1.05);
 }
 
+/* Responsive Grid View */
+@media (max-width: 600px) {
+    .book-card {
+        border-radius: var(--radius-lg);
+    }
+
+    .book-cover-wrapper {
+        aspect-ratio: 3 / 4;
+    }
+
+    .book-info {
+        padding: 0.75rem;
+    }
+
+    .book-category {
+        font-size: 0.55rem;
+        padding: 0.15rem 0.5rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .book-title {
+        font-size: 0.85rem;
+        margin-bottom: 0.35rem;
+        -webkit-line-clamp: 2;
+    }
+
+    .book-author {
+        font-size: 0.7rem;
+        margin-bottom: 0.15rem;
+    }
+
+    .book-year {
+        font-size: 0.65rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .book-description {
+        font-size: 0.7rem;
+        -webkit-line-clamp: 2;
+        line-height: 1.4;
+    }
+
+    .btn-action {
+        width: 36px;
+        height: 36px;
+        font-size: 1rem;
+    }
+
+    .book-overlay {
+        gap: 0.5rem;
+    }
+}
+
+@media (max-width: 400px) {
+    .book-info {
+        padding: 0.6rem;
+    }
+
+    .book-title {
+        font-size: 0.75rem;
+    }
+
+    .book-description {
+        display: none;
+    }
+
+    .btn-action {
+        width: 32px;
+        height: 32px;
+        font-size: 0.9rem;
+    }
+}
+
 /* Responsive List View */
 @media (max-width: 640px) {
     .book-card-list {
